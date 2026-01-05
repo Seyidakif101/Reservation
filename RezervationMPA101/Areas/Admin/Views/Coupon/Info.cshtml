@@ -1,0 +1,28 @@
+﻿
+@using RezervationMPA101.ViewModels.CouponVM
+@model CouponGetVM
+
+<div class="container mt-4">
+    <div class="card shadow">
+        <div class="card-header bg-dark text-white">
+            <h4>@Model.CouponTitle Details</h4>
+        </div>
+
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-7">
+                    <table class="table table-bordered">
+                        <tr>
+                            <th>Name</th>
+                            <td>@Model.CouponTitle</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-footer text-end">
+            <a asp-action="Index" class="btn btn-secondary">Back</a>
+        </div>
+    </div>
+</div>

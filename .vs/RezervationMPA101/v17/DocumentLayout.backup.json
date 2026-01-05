@@ -1,0 +1,521 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\viewmodels\\cityvm\\citycreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\viewmodels\\cityvm\\citycreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\viewmodels\\rezervationvm\\rezervationcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\viewmodels\\rezervationvm\\rezervationcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\areas\\admin\\controllers\\citycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\areas\\admin\\controllers\\citycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\models\\rezervation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\models\\rezervation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\areas\\admin\\views\\coupon\\info.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\areas\\admin\\views\\coupon\\info.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\areas\\admin\\controllers\\couponcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\areas\\admin\\controllers\\couponcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\areas\\admin\\views\\city\\info.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\areas\\admin\\views\\city\\info.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\areas\\admin\\views\\city\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\areas\\admin\\views\\city\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\areas\\admin\\views\\coupon\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\areas\\admin\\views\\coupon\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\viewmodels\\couponvm\\coupongetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\viewmodels\\couponvm\\coupongetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\viewmodels\\couponvm\\couponcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\viewmodels\\couponvm\\couponcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\viewmodels\\cityvm\\citygetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\viewmodels\\cityvm\\citygetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\areas\\admin\\views\\city\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\areas\\admin\\views\\city\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\areas\\admin\\views\\coupon\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\areas\\admin\\views\\coupon\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\models\\coupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\models\\coupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\rezervationmpa101.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\rezervationmpa101.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\models\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\models\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|c:\\users\\student\\desktop\\map201\\ruhin\u0060s task\\rezervationmpa101\\rezervationmpa101\\models\\baseent\\baseen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5855DD36-EAB7-4800-84E2-AF5DFE7D4A04}|RezervationMPA101\\RezervationMPA101.csproj|solutionrelative:rezervationmpa101\\models\\baseent\\baseen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Views\\Home\\Create.cshtml",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Views\\Home\\Create.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Views\\Home\\Create.cshtml",
+              "RelativeToolTip": "RezervationMPA101\\Views\\Home\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T06:51:54.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RezervationCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\ViewModels\\RezervationVm\\RezervationCreateVM.cs",
+              "RelativeDocumentMoniker": "RezervationMPA101\\ViewModels\\RezervationVm\\RezervationCreateVM.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\ViewModels\\RezervationVm\\RezervationCreateVM.cs",
+              "RelativeToolTip": "RezervationMPA101\\ViewModels\\RezervationVm\\RezervationCreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T06:42:12.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Info.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Views\\Coupon\\Info.cshtml",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Areas\\Admin\\Views\\Coupon\\Info.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Views\\Coupon\\Info.cshtml",
+              "RelativeToolTip": "RezervationMPA101\\Areas\\Admin\\Views\\Coupon\\Info.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T06:40:03.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "RezervationMPA101\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T05:51:39.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CouponCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\ViewModels\\CouponVM\\CouponCreateVM.cs",
+              "RelativeDocumentMoniker": "RezervationMPA101\\ViewModels\\CouponVM\\CouponCreateVM.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\ViewModels\\CouponVM\\CouponCreateVM.cs",
+              "RelativeToolTip": "RezervationMPA101\\ViewModels\\CouponVM\\CouponCreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T05:37:43.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Views\\City\\Index.cshtml",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Areas\\Admin\\Views\\City\\Index.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Views\\City\\Index.cshtml",
+              "RelativeToolTip": "RezervationMPA101\\Areas\\Admin\\Views\\City\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwEAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T06:25:20.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Rezervation.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Models\\Rezervation.cs",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Models\\Rezervation.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Models\\Rezervation.cs",
+              "RelativeToolTip": "RezervationMPA101\\Models\\Rezervation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T04:32:35.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "RezervationMPA101\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T04:37:23.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CityController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Controllers\\CityController.cs",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Areas\\Admin\\Controllers\\CityController.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Controllers\\CityController.cs",
+              "RelativeToolTip": "RezervationMPA101\\Areas\\Admin\\Controllers\\CityController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAwwEAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T05:21:22.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CityCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\ViewModels\\CityVM\\CityCreateVM.cs",
+              "RelativeDocumentMoniker": "RezervationMPA101\\ViewModels\\CityVM\\CityCreateVM.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\ViewModels\\CityVM\\CityCreateVM.cs",
+              "RelativeToolTip": "RezervationMPA101\\ViewModels\\CityVM\\CityCreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T05:25:47.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Program.cs",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Program.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Program.cs",
+              "RelativeToolTip": "RezervationMPA101\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T04:38:52.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RezervationMPA101.csproj",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\RezervationMPA101.csproj",
+              "RelativeDocumentMoniker": "RezervationMPA101\\RezervationMPA101.csproj",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\RezervationMPA101.csproj",
+              "RelativeToolTip": "RezervationMPA101\\RezervationMPA101.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-05T05:18:43.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "RezervationMPA101\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "RezervationMPA101\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-05T05:20:08.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Info.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Views\\City\\Info.cshtml",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Areas\\Admin\\Views\\City\\Info.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Views\\City\\Info.cshtml",
+              "RelativeToolTip": "RezervationMPA101\\Areas\\Admin\\Views\\City\\Info.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T06:31:48.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Views\\Coupon\\Index.cshtml",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Areas\\Admin\\Views\\Coupon\\Index.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Views\\Coupon\\Index.cshtml",
+              "RelativeToolTip": "RezervationMPA101\\Areas\\Admin\\Views\\Coupon\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T06:37:48.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CouponController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Controllers\\CouponController.cs",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Areas\\Admin\\Controllers\\CouponController.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Controllers\\CouponController.cs",
+              "RelativeToolTip": "RezervationMPA101\\Areas\\Admin\\Controllers\\CouponController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowEAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T05:21:43.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CouponGetVM.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\ViewModels\\CouponVM\\CouponGetVM.cs",
+              "RelativeDocumentMoniker": "RezervationMPA101\\ViewModels\\CouponVM\\CouponGetVM.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\ViewModels\\CouponVM\\CouponGetVM.cs",
+              "RelativeToolTip": "RezervationMPA101\\ViewModels\\CouponVM\\CouponGetVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T06:33:36.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "RezervationMPA101\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T06:23:27.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CityGetVM.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\ViewModels\\CityVM\\CityGetVM.cs",
+              "RelativeDocumentMoniker": "RezervationMPA101\\ViewModels\\CityVM\\CityGetVM.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\ViewModels\\CityVM\\CityGetVM.cs",
+              "RelativeToolTip": "RezervationMPA101\\ViewModels\\CityVM\\CityGetVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T06:26:14.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "RezervationMPA101\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T05:59:41.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Views\\City\\Create.cshtml",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Areas\\Admin\\Views\\City\\Create.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Views\\City\\Create.cshtml",
+              "RelativeToolTip": "RezervationMPA101\\Areas\\Admin\\Views\\City\\Create.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T05:46:15.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "RezervationMPA101\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAnwNUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T06:03:31.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "RezervationMPA101\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T06:13:11.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Views\\Coupon\\Create.cshtml",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Areas\\Admin\\Views\\Coupon\\Create.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Areas\\Admin\\Views\\Coupon\\Create.cshtml",
+              "RelativeToolTip": "RezervationMPA101\\Areas\\Admin\\Views\\Coupon\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T05:42:36.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "RezervationMPA101\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T04:50:47.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\appsettings.json",
+              "RelativeDocumentMoniker": "RezervationMPA101\\appsettings.json",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\appsettings.json",
+              "RelativeToolTip": "RezervationMPA101\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-05T04:37:47.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Coupon.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Models\\Coupon.cs",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Models\\Coupon.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Models\\Coupon.cs",
+              "RelativeToolTip": "RezervationMPA101\\Models\\Coupon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T04:27:02.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Contexts\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Contexts\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Contexts\\AppDbContext.cs",
+              "RelativeToolTip": "RezervationMPA101\\Contexts\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T04:40:41.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BaseEn.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Models\\BaseEnt\\BaseEn.cs",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Models\\BaseEnt\\BaseEn.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Models\\BaseEnt\\BaseEn.cs",
+              "RelativeToolTip": "RezervationMPA101\\Models\\BaseEnt\\BaseEn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T04:25:26.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "City.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Models\\City.cs",
+              "RelativeDocumentMoniker": "RezervationMPA101\\Models\\City.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\map201\\ruhin\u0060s task\\RezervationMPA101\\RezervationMPA101\\Models\\City.cs",
+              "RelativeToolTip": "RezervationMPA101\\Models\\City.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T04:24:13.501Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

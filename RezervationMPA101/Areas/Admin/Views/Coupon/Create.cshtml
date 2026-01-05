@@ -1,0 +1,20 @@
+﻿@using RezervationMPA101.ViewModels.CouponVM
+@model CouponCreateVM
+<div class="container">
+    <div class="row">
+        <form method="post">
+            <div class="form-group">
+                <label for="couponTitle">Coupon Title</label>
+                <input asp-for="CouponTitle" class="form-control" id="couponTitle" placeholder="CouponTitle">
+                <span asp-validation-for="CouponTitle" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label for="expireDate">Expire Date</label>
+                <input asp-for="ExpireDate" class="form-control" id="expireDate" placeholder="ExpireDate">
+                <span asp-validation-for="ExpireDate" class="text-danger"></span>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+            <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+        </form>
+    </div>
+</div>
