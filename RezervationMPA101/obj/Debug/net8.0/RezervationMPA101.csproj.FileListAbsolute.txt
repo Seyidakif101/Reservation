@@ -252,3 +252,4 @@ C:\Users\student\Desktop\map201\ruhin`s task\RezervationMPA101\RezervationMPA101
 C:\Users\student\Desktop\map201\ruhin`s task\RezervationMPA101\RezervationMPA101\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
 C:\Users\student\Desktop\map201\ruhin`s task\RezervationMPA101\RezervationMPA101\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
 C:\Users\student\Desktop\map201\ruhin`s task\RezervationMPA101\RezervationMPA101\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\student\Desktop\map201\ruhin`s task\RezervationMPA101\RezervationMPA101\obj\Debug\net8.0\RezervationMPA101.sourcelink.json

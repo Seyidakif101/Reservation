@@ -1,3 +1,8 @@
+wwwroot\assets\css\container.css
+wwwroot\assets\css\resetcss.css
+wwwroot\assets\css\style.css
+wwwroot\assets\css\successstyle.css
+wwwroot\assets\images\success.png
 wwwroot\admin\assets\css\maps\style.css.map
 wwwroot\admin\assets\css\style.css
 wwwroot\admin\assets\fonts\Roboto\Roboto-Black.eot
@@ -859,8 +864,3 @@ wwwroot\admin\assets\vendors\ti-icons\fonts\themify.svg
 wwwroot\admin\assets\vendors\ti-icons\fonts\themify.ttf
 wwwroot\admin\assets\vendors\ti-icons\fonts\themify.woff
 wwwroot\admin\assets\vendors\typeahead.js\typeahead.bundle.min.js
-wwwroot\assets\css\container.css
-wwwroot\assets\css\resetcss.css
-wwwroot\assets\css\style.css
-wwwroot\assets\css\successstyle.css
-wwwroot\assets\images\success.png

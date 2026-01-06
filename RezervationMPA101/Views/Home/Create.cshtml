@@ -1,42 +1,77 @@
 ﻿@using RezervationMPA101.ViewModels.RezervationVm
 @model RezervationCreateVM
-<div class="container">
-    <div class="row">
-        <form method="post" enctype="multipart/form-data">
-            <div class="form-group" >
-                <label for="couponName">Coupon Name</label>
-                <input asp-for="CouponName" class="form-control" id="couponName" placeholder="CouponName">
-                <span asp-validation-for="CouponName" class="text-danger"></span>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM</title>
+    <link rel="stylesheet" href="~/assets/css/resetcss.css">
+    <link rel="stylesheet" href="~/assets/css/container.css">
+    <link rel="stylesheet" href="~/assets/css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="form-box">
+            <div class="form-text">
+                <h1>Travel reservation form</h1>
             </div>
-            <div class="form-group">
-                <label for="firstName">First Name</label>
-                <input asp-for="FirstName" class="form-control" id="firstName" placeholder="FirstName">
-                <span asp-validation-for="FirstName" class="text-danger"></span>
+            <div class="form">
+                <h3>* denotes mandotory</h3>
+                <form asp-action="Create" method="post">
+
+                    <label>First Name*</label>
+                    <input asp-for="FirstName" />
+                    <span asp-validation-for="FirstName" class="text-danger"></span>
+
+                    <label>Last Name*</label>
+                    <input asp-for="LastName" />
+                    <span asp-validation-for="LastName" class="text-danger"></span>
+                    <label>Email*</label>
+                    <input asp-for="Email" />
+
+                    <label>Select Tour Package*</label>
+                    <select asp-for="CityId">
+                        @foreach (var city in ViewBag.City)
+                        {
+                            <option value="@city.Id">@city.Name</option>
+                        }
+                    </select>
+                    <span asp-validation-for="CityId" class="text-danger"></span>
+                    <label>What would you want to avail?</label>
+                    <input asp-for="isBoarding" /> Boarding
+                    <input asp-for="isFooding" /> Fooding
+                    <input asp-for="isSightseeing" /> Sightseeing
+                    <label>Discount Coupon</label>
+                    <input asp-for="CouponName" />
+                    <span asp-validation-for="CouponName" class="text-danger"></span>
+
+                    <div class="termsandconditions">
+
+                        <div>
+                            <input type="radio" asp-for="isTermsAccepted" value="true" id="agree" />
+                            <label for="agree">I agree</label>
+                        </div>
+
+                        <div>
+                            <input type="radio" asp-for="isTermsAccepted" value="false" id="disagree" />
+                            <label for="disagree">I disagree</label>
+                        </div>
+
+                        <span asp-validation-for="isTermsAccepted" class="text-danger"></span>
+                    </div>
+                    <div class="button">
+                        <button type="submit" class="btn">
+                            Complete reservation
+                        </button>
+                    </div>
+                </form>
+
             </div>
-            <div class="form-group">
-                <label for="lastName">Last Name</label>
-                <input asp-for="LastName" class="form-control" id="lastName" placeholder="LastName">
-                <span asp-validation-for="LastName" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label for="Email">Email</label>
-                <input asp-for="Email" class="form-control" id="Email" placeholder="Email">
-                <span asp-validation-for="Email" class="text-danger"></span>
-            </div>
-          
-            <div class="form-group">
-                <label for="city">City</label>
-                <select asp-for="CityId" class="form-control" id="city">
-                    <option value="null" disabled selected>Category</option>
-                    @foreach(var city in ViewBag.Cities)
-                    {
-                        <option value="@city.Id">@city.Name</option>
-					}
-				</select>
-                <span asp-validation-for="CityId" class="text-danger"></span>
-            </div>
-            <button type="submit" class="btn btn-primary">Submit</button>
-            <a asp-action="Index" class="btn btn-secondary">Cancel</a>
-        </form>
+        </div>
     </div>
-</div>
+</body>
+
+</html>

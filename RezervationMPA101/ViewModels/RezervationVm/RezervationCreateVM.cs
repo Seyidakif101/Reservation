@@ -16,6 +16,8 @@ namespace RezervationMPA101.ViewModels.RezervationVm
         public bool isBoarding { get; set; }
         public bool isFooding { get; set; }
         public bool isSightseeing { get; set; }
-        public bool isTermsAccepted { get; set; }
+        [Required(ErrorMessage = "Şərtləri qəbul etməlisiniz")]
+        public bool? isTermsAccepted { get; set; }
+
     }
 }

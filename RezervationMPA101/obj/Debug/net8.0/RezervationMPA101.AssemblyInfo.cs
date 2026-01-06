@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RezervationMPA101")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d85078fbc90c39ce6aac60911ec98d4289811572")]
 [assembly: System.Reflection.AssemblyProductAttribute("RezervationMPA101")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RezervationMPA101")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
